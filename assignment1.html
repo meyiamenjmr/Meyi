@@ -10,41 +10,45 @@
 	<script></script>
 
 	<style>
+body
+{
+width:100%;
+margin:0px;
+}
 		header
 		{
+		background-color:navy;
 		padding-top:30px;
 		padding-bottom:30px;
-		background-color:navy;
 		color:white;
 		text-align:center;
 		}
+
 		p
 		{
 		font-size:20px;
 		}
+
 		h2
 		{
 		text-align:center;
 		}
+
 		#one
 		{
 		background-color:skyblue;
 		display:flex;
-		gap:50px;
-		width:100%;
-		padding:20px;
+		gap:20px;
+		padding:10px;
 		}
 		a
 		{
 		background-color:pink;
-		width:150px;
 		text-align:center;
 		border-radius:10px;
 		padding:10px;
 		}
-		#two
-		{
-		margin-left:350px;}
+
 		#three
 		{
 		background-color:grey;
@@ -52,43 +56,47 @@
 		grid-template-columns:50% 50%; 
 		gap:5px;
 		}
+
 		#four
 		{ 
 		background-color:skyblue;
 		border-radius:30px;
 		font-size:20px;
 		text-align:center;
-		padding:80px;
-		width:550px;
-		margin-left:45px;
+		padding:40px;
 		}
+
 		#five
 		{
 		text-align:center;
 		}
+
 		#six
 		{
-		display:inline-block;
-		width:450px;
-		background-color:green;
+		
+		display:grid;
+		grid-template-columns:32% 32% 32%;
+		gap:20px;
 		font-size:20px;
 		text-align:center;
-		padding:30px;
+		
 		border-radius:20px;
-		margin-left:7px;
 		}
+
 		#seven
 		{
 		background-color:navy;
 		color:white;
-		width:100%;
-		margin:0px;
 		padding:30px;
 		}
+
 		#eight
 		{
-		margin-left:600px;
+		text-align:center;
 		}
+		
+		
+		
 	</style>
 </head>
 
@@ -98,8 +106,8 @@
 		<p>Learn | Practice | Grow</p>
 	</header>
 
-<div id="one">
-<a href="https://www.instagram.com" id="two">Instagram</a>
+<div id="one" >
+<a href="https://www.instagram.com" style="margin-left:500px;">Instagram</a>
 <a href="https://www.facebook.com" >Facebook</a>
 <a href="https://www.twitter.com" >Twitter</a>
 <a href="https://www.linkend.com">Linkend</a>
@@ -116,10 +124,14 @@
 
 <h2 id="five">Why Choose Us?</h2>
 
-<p id="six">Practical Training</p>
-<p id="six">Experienced faculty</p>
-<p id="six">Computer Labs</p>
+<div id="six">
+<p style="background-color:green; padding:20px; ">Practical Training</p>
+<p style="background-color:green; padding:20px;">Experienced faculty</p>
+<p style="background-color:green; padding:20px;">Computer Labs</p>
+</div>
+
 <br><br>
+
 <div id="seven">
 <p id="eight">@2026 MEYIMENLA CAA9</p>
 </div>
